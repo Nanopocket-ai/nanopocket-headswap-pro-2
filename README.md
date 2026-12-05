@@ -4,15 +4,15 @@
 
 ### A new model behind the same button: truer likeness, seamless in group photos, your light.
 
-[![Try HeadSwap Pro 2.0](https://img.shields.io/badge/Try_HeadSwap_Pro_2.0-ff3d7f?style=for-the-badge)](https://nanopocket.ai/headswap-pro/index.html?model=v2) [![Pro 1.0 vs Pro 2.0, side by side](https://img.shields.io/badge/Pro_1.0_vs_Pro_2.0%2C_side_by_side-5b6cff?style=for-the-badge)](https://nanopocket.ai/headswap-pro#pro2) [![Recast a whole group](https://img.shields.io/badge/Recast_a_whole_group-5b6cff?style=for-the-badge)](https://nanopocket.ai/headswap-pro/group.html) [![HeadSwap Pro launch film](https://img.shields.io/badge/HeadSwap_Pro_launch_film-5b6cff?style=for-the-badge)](https://youtu.be/qy2w3wVwZq0) [![NanoPocket Website](https://img.shields.io/badge/NanoPocket_Website-111827?style=for-the-badge)](https://nanopocket.ai)
+[![Try HeadSwap Pro 2.0](https://img.shields.io/badge/Try_HeadSwap_Pro_2.0-ff3d7f?style=for-the-badge)](https://nanopocket.ai/headswap-pro/index.html?model=v2) [![Pro 1.0 vs Pro 2.0, side by side](https://img.shields.io/badge/Pro_1.0_vs_Pro_2.0%2C_side_by_side-5b6cff?style=for-the-badge)](https://nanopocket.ai/headswap-pro#pro2) [![Recast a whole group](https://img.shields.io/badge/Recast_a_whole_group-5b6cff?style=for-the-badge)](https://nanopocket.ai/headswap-pro/group.html) [![HeadSwap Pro launch film](https://img.shields.io/badge/HeadSwap_Pro_launch_film-5b6cff?style=for-the-badge)](https://youtu.be/qy2w3wVwZq0) [![NanoPocket Website](https://img.shields.io/badge/NanoPocket_Website-111827?style=for-the-badge)](https://nanopocket.ai) [![Watch on YouTube](https://img.shields.io/badge/Watch_on_YouTube-ff0000?style=for-the-badge)](https://youtu.be/opvBpgpA4nY)
 
 </div>
 
 ## 🎬 Demo video
 
-[![Nano HeadSwap Pro 2.0 – Starring You demo](thumbnail.jpg)](video.mp4)
+[![Nano HeadSwap Pro 2.0 – Starring You demo](thumbnail.jpg)](https://youtu.be/opvBpgpA4nY)
 
-▶️ **[Watch the demo video](video.mp4)**
+▶️ **[Watch on YouTube](https://youtu.be/opvBpgpA4nY)**
 
 ## ✨ About Nano HeadSwap Pro 2.0
 
